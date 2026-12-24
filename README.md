@@ -21,9 +21,22 @@
   </picture>
 </a>
 
+<br>
+
 <p align="center">
   <a href="https://kerey404.github.io/docusleuth-ai/"><strong>Try DocuSleuth AI ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Kerey404?tab=repositories">All repositories</a>
 </p>
 
+### Private projects
+
+<img align="left" src="./assets/store.svg" width="52" alt="">
+
+**Retail dashboard**<br>
+Track orders, revenue and stock in one place. Repeat imports update existing orders without creating duplicates.
+
+<img align="left" src="./assets/notes.svg" width="52" alt="">
+
+**Course assistant**<br>
+Tutors review assignments, edit feedback drafts and choose who receives each message.
