@@ -9,9 +9,3 @@
 <p align="center">
 <picture><source media="(max-width: 1020px)" srcset="https://raw.githubusercontent.com/Kerey404/Kerey404/main/assets/retail-mobile.svg" width="100%"><img src="./assets/retail.svg" width="50%" alt="Retail dashboard — Track orders, revenue and stock in one place. Repeat imports update existing orders without creating duplicates."></picture><picture><source media="(max-width: 1020px)" srcset="https://raw.githubusercontent.com/Kerey404/Kerey404/main/assets/course-mobile.svg" width="100%"><img src="./assets/course.svg" width="50%" alt="Course assistant — Tutors review assignments, edit feedback drafts and choose who receives each message."></picture>
 </p>
-
-<p align="center">
-  <a href="https://kerey404.github.io/docusleuth-ai/"><strong>Try DocuSleuth AI ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/Kerey404?tab=repositories">All repositories</a>
-</p>
