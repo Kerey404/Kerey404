@@ -1,11 +1,1 @@
-<p align="center">
-<picture><source media="(max-width: 1020px)" srcset="https://raw.githubusercontent.com/Kerey404/Kerey404/main/assets/motion/shell-narrow.svg" width="100%"><img src="./assets/motion/shell.svg" width="100%" alt="Kerey404 · Bakytzhan · Backend &amp; AI Engineer · Kazakhstan. Linux terminal with whoami, uname, git and ls, surrounded by point-cloud hands and moving equations."></picture>
-</p>
-
-<p align="center">
-<a href="https://github.com/Kerey404/docusleuth-ai"><picture><source media="(max-width: 1020px)" srcset="https://raw.githubusercontent.com/Kerey404/Kerey404/main/assets/motion/folio-narrow.svg" width="100%"><img src="./assets/motion/folio.svg" width="33.3%" alt="DocuSleuth AI — Review scanned essays in Kazakh, Russian and English. Tesseract OCR · JavaScript · PDF."></picture></a><a href="https://github.com/Kerey404/qalacheck"><picture><source media="(max-width: 1020px)" srcset="https://raw.githubusercontent.com/Kerey404/Kerey404/main/assets/motion/atlas-narrow.svg" width="100%"><img src="./assets/motion/atlas.svg" width="33.3%" alt="QalaCheck — Report and track courtyard repairs in Astana. Next.js · MapLibre · PostGIS."></picture></a><a href="https://github.com/Kerey404/ragsys1"><picture><source media="(max-width: 1020px)" srcset="https://raw.githubusercontent.com/Kerey404/Kerey404/main/assets/motion/index-narrow.svg" width="100%"><img src="./assets/motion/index.svg" width="33.3%" alt="RAG Assistant — Ask questions and get answers with citations from your files. Python · FastAPI · Qdrant."></picture></a>
-</p>
-
-<p align="center">
-<picture><source media="(max-width: 1020px)" srcset="https://raw.githubusercontent.com/Kerey404/Kerey404/main/assets/motion/ledger-narrow.svg" width="100%"><img src="./assets/motion/ledger.svg" width="50%" alt="Retail dashboard — Track sales, orders and inventory. Import orders again to update them in place."></picture><picture><source media="(max-width: 1020px)" srcset="https://raw.githubusercontent.com/Kerey404/Kerey404/main/assets/motion/tutor-narrow.svg" width="100%"><img src="./assets/motion/tutor.svg" width="50%" alt="Course assistant — Tutors review assignments, edit feedback and choose who receives it."></picture>
-</p>
+<img src="./assets/header.svg" width="100%" alt="Kerey404">
